@@ -39,6 +39,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0125-valid-palindrome/) | Easy |
 | [0412-fizz-buzz](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -60,5 +61,6 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
