@@ -16,14 +16,22 @@ int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {
         return NULL;
     }
 
+    // LeetCode constraints specify 0 <= nums[i] <= 100
+    int count[101] = {0};
     for (int i = 0; i < numsSize; i++) {
-        int count = 0;
-        for (int j = 0; j < numsSize; j++) {
-            if (j != i && nums[j] < nums[i]) {
-                count++;
-            }
-        }
-        ans[i] = count;
+        count[nums[i]]++;
+    }
+
+    // Convert count[v] to store how many numbers are strictly less than v
+    int runningLess = 0;
+    for (int v = 0; v <= 100; v++) {
+        int c = count[v];
+        count[v] = runningLess;
+        runningLess += c;
+    }
+
+    for (int i = 0; i < numsSize; i++) {
+        ans[i] = count[nums[i]];
     }
 
     return ans;
