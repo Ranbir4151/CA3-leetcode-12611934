@@ -17,4 +17,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2235-add-two-integers](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/2235-add-two-integers/) | Easy |
 <!---LeetCode Topics End-->
