@@ -20,5 +20,14 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/2235-add-two-integers/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
