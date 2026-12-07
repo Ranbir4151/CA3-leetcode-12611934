@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -23,6 +24,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/0412-fizz-buzz/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2235-add-two-integers](https://github.com/Ranbir4151/CA3-leetcode-12611934/tree/main/2235-add-two-integers/) | Easy |
 ## String
 | Problem Name | Difficulty |
